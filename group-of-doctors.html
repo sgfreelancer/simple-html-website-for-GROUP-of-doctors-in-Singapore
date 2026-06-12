@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Singapore Doctors Group</title>
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family:Arial, sans-serif;
+    }
+
+    body{
+        background:#f5f9fc;
+        color:#333;
+        line-height:1.6;
+    }
+
+    header{
+        background:#0077b6;
+        color:white;
+        text-align:center;
+        padding:50px 20px;
+    }
+
+    header h1{
+        font-size:2.5rem;
+        margin-bottom:10px;
+    }
+
+    nav{
+        background:#005f8f;
+        text-align:center;
+        padding:15px;
+    }
+
+    nav a{
+        color:white;
+        text-decoration:none;
+        margin:0 15px;
+        font-weight:bold;
+    }
+
+    .container{
+        width:90%;
+        max-width:1200px;
+        margin:auto;
+        padding:50px 0;
+    }
+
+    .about{
+        text-align:center;
+        margin-bottom:50px;
+    }
+
+    .about h2{
+        color:#0077b6;
+        margin-bottom:15px;
+    }
+
+    .doctors{
+        display:grid;
+        grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+        gap:25px;
+    }
+
+    .doctor-card{
+        background:white;
+        padding:25px;
+        border-radius:10px;
+        box-shadow:0 3px 10px rgba(0,0,0,0.1);
+        text-align:center;
+    }
+
+    .doctor-card img{
+        width:120px;
+        height:120px;
+        border-radius:50%;
+        margin-bottom:15px;
+    }
+
+    .doctor-card h3{
+        color:#0077b6;
+        margin-bottom:10px;
+    }
+
+    .services{
+        background:white;
+        padding:40px;
+        border-radius:10px;
+        margin-top:50px;
+        box-shadow:0 3px 10px rgba(0,0,0,0.1);
+    }
+
+    .services h2{
+        color:#0077b6;
+        margin-bottom:20px;
+        text-align:center;
+    }
+
+    .services ul{
+        list-style:none;
+        text-align:center;
+    }
+
+    .services li{
+        padding:8px;
+    }
+
+    .contact{
+        text-align:center;
+        margin-top:50px;
+    }
+
+    .contact h2{
+        color:#0077b6;
+        margin-bottom:15px;
+    }
+
+    footer{
+        background:#003f5c;
+        color:white;
+        text-align:center;
+        padding:20px;
+        margin-top:50px;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Singapore Doctors Group</h1>
+    <p>Dedicated Healthcare Professionals Serving the Community</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#doctors">Doctors</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="container">
+
+    <section id="about" class="about">
+        <h2>About Our Medical Group</h2>
+        <p>
+            We are a team of experienced doctors in Singapore providing
+            comprehensive healthcare services for individuals and families.
+            Our commitment is to deliver quality medical care with compassion,
+            professionalism, and modern healthcare solutions.
+        </p>
+    </section>
+
+    <section id="doctors">
+        <h2 style="text-align:center;color:#0077b6;margin-bottom:30px;">
+            Meet Our Doctors
+        </h2>
+
+        <div class="doctors">
+
+            <div class="doctor-card">
+                <img src="https://via.placeholder.com/120" alt="Doctor">
+                <h3>Dr. John Tan</h3>
+                <p>General Practitioner</p>
+                <p>15+ years of clinical experience.</p>
+            </div>
+
+            <div class="doctor-card">
+                <img src="https://via.placeholder.com/120" alt="Doctor">
+                <h3>Dr. Sarah Lim</h3>
+                <p>Family Medicine</p>
+                <p>Specialized in preventive healthcare.</p>
+            </div>
+
+            <div class="doctor-card">
+                <img src="https://via.placeholder.com/120" alt="Doctor">
+                <h3>Dr. Michael Lee</h3>
+                <p>Internal Medicine</p>
+                <p>Expert in chronic disease management.</p>
+            </div>
+
+            <div class="doctor-card">
+                <img src="https://via.placeholder.com/120" alt="Doctor">
+                <h3>Dr. Emily Wong</h3>
+                <p>Pediatrics</p>
+                <p>Providing care for children and adolescents.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <h2>Our Services</h2>
+        <ul>
+            <li>✔ General Medical Consultation</li>
+            <li>✔ Family Healthcare</li>
+            <li>✔ Health Screening Packages</li>
+            <li>✔ Chronic Disease Management</li>
+            <li>✔ Vaccinations & Immunizations</li>
+            <li>✔ Pediatric Care</li>
+            <li>✔ Telemedicine Consultation</li>
+        </ul>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Contact Us</h2>
+        <p><strong>Singapore Doctors Group</strong></p>
+        <p>123 Medical Centre, Singapore</p>
+        <p>Phone: +65 6123 4567</p>
+        <p>Email: info@singaporedoctorsgroup.sg</p>
+    </section>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 Singapore Doctors Group. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
